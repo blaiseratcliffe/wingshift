@@ -22,6 +22,7 @@ small{font:700 12px/1.5 "Courier New",monospace;text-transform:uppercase;letter-
 h1,h2,h3,p{margin:0}
 h1{font-size:clamp(62px,6.6vw,98px);letter-spacing:-.065em;line-height:.98;margin:20px 0 24px}
 em{color:var(--accent);font-style:normal}
+.copy h1{font-size:min(6vw,86px)}
 .copy p,.banner p{color:#d0ded9;max-width:465px;font-size:clamp(18px,1.45vw,21px);line-height:1.5}
 .actions{gap:28px;margin-top:34px;font-size:16px}
 .actions .button{background:var(--accent);padding:13px 24px;border-radius:30px;color:var(--dark);display:flex;align-items:center;gap:20px}
@@ -70,6 +71,7 @@ nav{gap:15px;font-size:14px}
 .hero{background:radial-gradient(ellipse 80% 44% at 60% 85%,#246550,transparent),var(--dark)}
 .hero:before{background-size:auto 65%;background-position:center bottom;mask-image:linear-gradient(transparent 33%,black 70%)}
 h1{font-size:clamp(52px,12vw,73px);margin:16px 0 20px}
+.copy h1{font-size:min(12vw,73px)}
 .copy p{font-size:17px}
 .actions{margin-top:24px;flex-wrap:wrap;gap:20px}
 .phone{position:relative;display:block;left:auto;width:min(74%,300px);margin:52px auto -190px;transform:rotate(5deg)}
