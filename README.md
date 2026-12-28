@@ -2,9 +2,9 @@
 
 WingShift Offline is an iPhone app for compatible Avinox-powered e-bikes. Riders pair their bike with Avinox Ride before traveling, then use WingShift to adjust region settings over Bluetooth without an internet connection.
 
-This repository contains the public website hosted on GitHub Pages.
+This repository contains the public website at [wingshift.app](https://wingshift.app/), hosted on GitHub Pages. The `CNAME` file sets that domain.
 
-[Overview](https://blaiseratcliffe.github.io/wingshift/) · [Travel guide](https://blaiseratcliffe.github.io/wingshift/support/#travel) · [Support](https://blaiseratcliffe.github.io/wingshift/support/) · [Privacy policy](https://blaiseratcliffe.github.io/wingshift/privacy/)
+[Overview](https://wingshift.app/) · [Travel guide](https://wingshift.app/support/#travel) · [Support](https://wingshift.app/support/) · [Privacy policy](https://wingshift.app/privacy/)
 
 ## Preview locally
 
@@ -25,4 +25,4 @@ Open [localhost](http://127.0.0.1:8000/) and follow the Support and Privacy link
 | [privacy/index.html](privacy/index.html) | App privacy policy and GitHub Pages hosting disclosure |
 | [site.css](site.css) | Shared styles for all three pages |
 
-Keep support instructions and privacy disclosures in sync with the app’s Help content. Use relative links so pages and assets load under the `/wingshift/` path on GitHub Pages.
+Keep support instructions and privacy disclosures in sync with the app’s Help content. Use relative links so pages and assets load both at wingshift.app and in the local preview.
