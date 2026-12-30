@@ -29,5 +29,6 @@ Open [localhost](http://127.0.0.1:8000/) and follow the Support and Privacy link
 | [share.jpg](share.jpg) | The picture shown when a link to the site is shared (1200 × 630) |
 | [sitemap.xml](sitemap.xml), [robots.txt](robots.txt) | The list of pages for search engines, and the file that points crawlers to it |
 | [google8ee5260ad9c50ac3.html](google8ee5260ad9c50ac3.html) | Proves to Google Search Console who owns the site. Removing it ends the verification |
+| [BingSiteAuth.xml](BingSiteAuth.xml) | The same proof for Bing Webmaster Tools. Removing it ends the verification |
 
 Keep support instructions and privacy disclosures in sync with the app’s Help content. Use relative links so pages and assets load both at wingshift.app and in the local preview. The exceptions are the addresses in each page’s `<head>` that search engines and link previews read (the canonical address, the `og:` tags and the data block): those must be full `https://wingshift.app/` addresses. The data block on the Support page repeats its frequently asked questions word for word, so change both together.
