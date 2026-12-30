@@ -25,7 +25,7 @@ Open [localhost](http://127.0.0.1:8000/) and follow the Support and Privacy link
 | [privacy/index.html](privacy/index.html) | App privacy policy and GitHub Pages hosting disclosure |
 | [site.css](site.css) | Shared styles for all three pages |
 | [fonts/](fonts) | The headline font, Barlow Condensed Bold, and its licence (SIL Open Font License 1.1) |
-| [shots/](shots) | App screenshots shown on the overview page |
+| [shots/](shots) | App screenshots shown on the overview page. The `en-store-` ones are from the iPhone simulator; the `demo-` ones (a change from 25 to 45 km/h) are from the app’s demo page |
 | [share.jpg](share.jpg) | The picture shown when a link to the site is shared (1200 × 630) |
 | [sitemap.xml](sitemap.xml), [robots.txt](robots.txt) | The list of pages for search engines, and the file that points crawlers to it |
 | [google8ee5260ad9c50ac3.html](google8ee5260ad9c50ac3.html) | Proves to Google Search Console who owns the site. Removing it ends the verification |
