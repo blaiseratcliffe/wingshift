@@ -4,24 +4,178 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WingShift Offline | Travel settings for Avinox-powered e-bikes</title>
-<meta name="description" content="WingShift works only with compatible Avinox-powered e-bikes. Pair before traveling, then adjust region settings offline on your iPhone.">
+<meta name="description" content="WingShift works only with compatible Avinox-powered e-bikes. Change your bike’s region over Bluetooth and see each region’s assist limit, offline on your phone.">
 <meta name="theme-color" content="#08241f">
 <link rel="icon" href="./icon.png">
-<link rel="stylesheet" href="./site.css?v=2">
+<link rel="preload" href="./fonts/BarlowCondensed-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./site.css?v=3">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <header><div class="wrap"><a class="brand" href="./"><img src="./icon.png" width="42" height="42" alt="">WingShift</a>
-<nav aria-label="Main"><a href="./" aria-current="page">Overview</a><a href="./support/">Support</a><a href="./privacy/">Privacy</a></nav></div></header>
+<nav aria-label="Main"><a href="./" aria-current="page">Overview</a><a href="./support/">Support</a><a href="./privacy/">Privacy</a><a class="get-link" href="#get">Get the app</a></nav></div></header>
+
 <main>
-<div class="hero"><div class="wrap">
-<div class="copy"><small>WingShift Offline &nbsp; / &nbsp; iPhone</small>
-<h1>Cross borders.<br><em>Stay offline.</em></h1>
-<p><strong>For compatible Avinox-powered e-bikes only.</strong> Pair before you leave, then adjust region settings from your iPhone abroad without Wi-Fi or roaming data.</p>
-<div class="actions"><a class="button" href="support/#travel">Travel guide <span>→</span></a><a href="support/#compatibility">Check compatibility</a></div>
-</div><img class="phone" src="preview.png" alt="WingShift preview with a simulated bike, estimated assistance cutoff and region controls" width="832" height="1780">
-</div></div>
-<div class="wrap features"><section><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l14 12-7 5V1l7 5L5 18"/></svg><h2>Before you leave</h2><p>Pair your bike with Avinox Ride while you have internet access. Then open WingShift and note your original region and standard regional limit.</p></section><section><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h4m4 0h10M3 17h10m4 0h4M7 4h4v6H7zM13 14h4v6h-4z"/></svg><h2>At your destination</h2><p>Park your bike and connect over Bluetooth. Choose a region preset that meets local requirements and check its standard regional limit before applying it.</p></section><section><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-8 9 8v11h-6v-7H9v7H3z"/></svg><h2>Back home</h2><p>Use your notes to restore your original region and standard regional limit. Check that both match, as WingShift won’t restore them automatically.</p></section></div>
-<div class="wrap note"><h2>Check the rules where you ride</h2><p>Check local regulations before you travel. A region preset alone doesn’t guarantee your bike is legal to ride. Only apply permitted settings and verify the region and standard regional limit before riding. The settings your bike reports may differ from actual motor behavior.</p><p>WingShift requires iOS 17 or later and a compatible Avinox drive system, display and firmware. Other motor systems aren’t supported. There’s also an advanced diagnostic report if you want to look at more of what your bike reports. Your bike details and diagnostic logs stay on your iPhone unless you share a report.</p><a href="support/#setup">Pair your bike before you travel →</a></div></main>
+<section class="hero"><div class="wrap">
+  <h1>Change the region.<br>Ride without borders.</h1>
+  <div class="copy">
+    <p class="lead">WingShift sets the region on your Avinox-powered e-bike from your phone, over Bluetooth. Each region has its own assist limit: 25 km/h in Europe, 32 in the United States, 45 in New Zealand.</p>
+    <p class="without">No VPN. No SpeedBox. No speed sensor hack.</p>
+    <div class="stores" role="group" aria-label="Where to get WingShift">
+      <div class="store"><b>iPhone</b> <span>Coming soon</span></div>
+      <div class="store"><b>Android</b> <span>Coming soon</span></div>
+    </div>
+    <p class="only">For compatible Avinox-powered e-bikes only.</p>
+  </div>
+  <figure class="phone"><img src="shots/en-store-1.webp" width="660" height="1435" alt="WingShift connected to a bike that reports New Zealand (NZ) with a standard regional limit of 45 km/h"></figure>
+</div></section>
+
+<section class="story" id="how">
+  <svg class="route" aria-hidden="true"><path class="ghost"/><path class="live"/><circle class="head" r="9"/></svg>
+  <div class="wrap">
+    <h2>How a change goes</h2>
+    <p class="intro">Pair your bike once in Avinox Ride. After that WingShift needs no internet, no account and nothing fitted to the bike.</p>
+
+    <article class="step">
+      <div class="rail"><span class="stop" data-stop>1</span></div>
+      <div class="text">
+        <h3>Pick a region</h3>
+        <p>Connect over Bluetooth and WingShift reads the region your bike is set to. Open the list to see every region with its limit, or type a country to find its region.</p>
+      </div>
+      <figure class="phone"><img src="shots/en-store-2.webp" width="660" height="1435" loading="lazy" alt="The region list, each country shown with its region code and limit, such as Brazil (BR 45 km/h) and Canada (CA 32 km/h)"></figure>
+    </article>
+
+    <article class="step flip">
+      <div class="rail"><span class="stop" data-stop>2</span></div>
+      <div class="text">
+        <h3>Review it, then apply</h3>
+        <p>You see the current region and limit beside the new ones before anything is sent. Nothing changes on the bike until you tap Apply settings.</p>
+      </div>
+      <figure class="phone"><img src="shots/en-store-4.webp" width="660" height="1435" loading="lazy" alt="The review screen, showing the current and the new region and standard regional limit above the Apply settings button"></figure>
+    </article>
+
+    <article class="step">
+      <div class="rail"><span class="stop" data-stop>3</span></div>
+      <div class="text">
+        <h3>See it verified</h3>
+        <p>WingShift reads the bike again and shows Settings verified once the bike reports the new values.</p>
+        <p>Going back works the same way: pick your original region and apply it.</p>
+        <p class="aside">The screens here show a change from New Zealand back to Europe.</p>
+      </div>
+      <figure class="phone"><img src="shots/en-store-5.webp" width="660" height="1435" loading="lazy" alt="The main screen after a change, with the notice Settings verified and the bike reporting Europe (EU), 25 km/h"></figure>
+    </article>
+  </div>
+</section>
+
+<section class="limits"><div class="wrap">
+  <h2>Every region has its limit</h2>
+  <p class="intro">This is the speed WingShift’s table of region presets holds for each region. Some of the presets:</p>
+  <div class="cols">
+    <div><p class="num">25 <small>km/h</small></p><div class="bar" aria-hidden="true"><i style="width:55.6%"></i></div>
+      <ul><li><b>Europe</b> (EU)</li><li><b>United Kingdom</b> (GB)</li><li><b>Switzerland</b> (CH)</li><li><b>Australia</b> (AU)</li></ul></div>
+    <div><p class="num">32 <small>km/h</small></p><div class="bar" aria-hidden="true"><i style="width:71.1%"></i></div>
+      <ul><li><b>United States</b> (US)</li><li><b>Canada</b> (CA)</li><li><b>South Africa</b> (ZA)</li></ul></div>
+    <div><p class="num">45 <small>km/h</small></p><div class="bar" aria-hidden="true"><i style="width:100%"></i></div>
+      <ul><li><b>New Zealand</b> (NZ)</li><li><b>Hong Kong</b> (HK)</li><li><b>Brazil</b> (BR)</li></ul></div>
+  </div>
+  <p class="foot">With the region set to United States (US), compatible bikes let you choose 25, 32 or 45 km/h (16, 20 or 28 mph) on the bike’s display. Your bike’s hardware, firmware and other settings may affect actual assistance.</p>
+</div></section>
+
+<section class="rules"><div class="wrap">
+  <h2>Check the rules where you ride</h2>
+  <div>
+    <p>A region preset alone doesn’t guarantee your bike is legal to ride. A higher limit can make it illegal where that speed isn’t allowed, so only apply settings that are permitted where you ride.</p>
+    <p>Verification means the bike reported the expected values. It can’t confirm motor behavior, mechanical safety, manufacturer approval or legal compliance.</p>
+  </div>
+</div></section>
+
+<section class="get" id="get"><div class="wrap">
+  <div>
+    <h2>Get WingShift</h2>
+    <div class="stores" role="group" aria-label="Where to get WingShift">
+      <div class="store"><b>iPhone</b> <span>Coming soon</span></div>
+      <div class="store"><b>Android</b> <span>Coming soon</span></div>
+    </div>
+  </div>
+  <div>
+    <h3>What you need</h3>
+    <p>A compatible Avinox drive system, display and firmware, and an iPhone with iOS 17 or later. Other motor systems aren’t supported. Pair your bike in Avinox Ride first.</p>
+    <p class="more"><a href="support/#setup">Pair your bike and get set up</a> <a href="support/#compatibility">Check compatibility</a></p>
+    <h3>Also in the app</h3>
+    <p>There’s an advanced diagnostic report if you want to look at more of what your bike reports. Your bike details and diagnostic logs stay on your phone unless you share a report.</p>
+  </div>
+</div></section>
+</main>
+
 <footer><div class="wrap"><div><b>© 2026 Blaise Ratcliffe</b><a href="./support/">Support</a><a href="./privacy/">Privacy Policy</a></div>
 <p>WingShift is independent of DJI, Avinox, Amflow and other bike or component manufacturers. They do not sponsor, endorse or officially support WingShift. Product names identify compatible equipment or services. All trademarks belong to their respective owners.</p></div></footer>
+
+<script>
+(function () {
+  var story = document.querySelector(".story");
+  var svg = story.querySelector(".route");
+  var ghost = svg.querySelector(".ghost"), live = svg.querySelector(".live"), head = svg.querySelector(".head");
+  var stops = [].slice.call(story.querySelectorAll("[data-stop]"));
+  var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var length = 0, stopY = [], ticking = false;
+
+  function layout() {
+    var box = story.getBoundingClientRect();
+    svg.setAttribute("viewBox", "0 0 " + box.width + " " + box.height);
+    var d = "";
+    stopY = [];
+    stops.forEach(function (stop, i) {
+      var s = stop.getBoundingClientRect();
+      var step = stop.closest(".step").getBoundingClientRect();
+      var x = s.left - box.left + s.width / 2;
+      var y = s.top - box.top + s.height / 2;
+      var bottom = step.bottom - box.top;
+      stopY.push(y);
+      if (i === 0) {
+        // start above the first number, but clear of the paragraph over it
+        var introBottom = story.querySelector(".intro").getBoundingClientRect().bottom - box.top;
+        d = "M" + x + " " + Math.max(y - 150, introBottom + 24) + " L" + x + " " + bottom;
+      } else {
+        var p = stops[i - 1].getBoundingClientRect();
+        var px = p.left - box.left + p.width / 2;
+        var pb = stops[i - 1].closest(".step").getBoundingClientRect().bottom - box.top;
+        var mid = (pb + y) / 2;
+        d += " C" + px + " " + mid + " " + x + " " + mid + " " + x + " " + y + " L" + x + " " + bottom;
+      }
+    });
+    ghost.setAttribute("d", d);
+    live.setAttribute("d", d);
+    length = live.getTotalLength();
+    live.style.strokeDasharray = length;
+    draw();
+  }
+
+  // The line is drawn as far as the point 60% down the window.
+  function draw() {
+    ticking = false;
+    var box = story.getBoundingClientRect();
+    var target = still ? box.height : window.innerHeight * 0.6 - box.top;
+    var lo = 0, hi = length;
+    for (var i = 0; i < 22; i++) {
+      var m = (lo + hi) / 2;
+      if (live.getPointAtLength(m).y < target) lo = m; else hi = m;
+    }
+    live.style.strokeDashoffset = length - lo;
+    live.style.visibility = lo > 1 ? "" : "hidden";
+    var p = live.getPointAtLength(lo);
+    head.setAttribute("cx", p.x);
+    head.setAttribute("cy", p.y);
+    head.style.display = lo > 1 && lo < length - 1 ? "" : "none";
+    stops.forEach(function (stop, i) { stop.classList.toggle("on", p.y >= stopY[i] - 1); });
+  }
+
+  function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(draw); } }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", layout);
+  window.addEventListener("load", layout);
+  // The steps also move when the headline font arrives or the text size changes.
+  if (window.ResizeObserver) new ResizeObserver(layout).observe(story);
+  layout();
+})();
+</script>
 </body></html>

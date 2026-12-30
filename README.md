@@ -8,7 +8,7 @@ This repository contains the public website at [wingshift.app](https://wingshift
 
 ## Preview locally
 
-The site uses plain HTML and CSS with no build step. From the repository root, run the following command with Python 3.
+The site uses plain HTML and CSS, with one short script on the overview page, and no build step. From the repository root, run the following command with Python 3.
 
 ```sh
 python -m http.server 8000 --bind 127.0.0.1
@@ -20,9 +20,11 @@ Open [localhost](http://127.0.0.1:8000/) and follow the Support and Privacy link
 
 | File | Contents |
 | --- | --- |
-| [index.html](index.html) | App overview and travel guidance |
+| [index.html](index.html) | App overview: changing the region and what each region’s limit is |
 | [support/index.html](support/index.html) | Compatibility, pairing, troubleshooting, and FAQs |
 | [privacy/index.html](privacy/index.html) | App privacy policy and GitHub Pages hosting disclosure |
 | [site.css](site.css) | Shared styles for all three pages |
+| [fonts/](fonts) | The headline font, Barlow Condensed Bold, and its licence (SIL Open Font License 1.1) |
+| [shots/](shots) | App screenshots shown on the overview page |
 
 Keep support instructions and privacy disclosures in sync with the app’s Help content. Use relative links so pages and assets load both at wingshift.app and in the local preview.
