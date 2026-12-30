@@ -3,8 +3,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>WingShift Offline | Travel settings for Avinox-powered e-bikes</title>
-<meta name="description" content="WingShift works only with compatible Avinox-powered e-bikes. Change your bike’s region over Bluetooth and see each region’s assist limit, offline on your phone.">
+<title>WingShift | Change the region on Avinox-powered e-bikes</title>
+<meta name="description" content="Change your bike’s region over Bluetooth and see each region’s assist limit. WingShift works offline on your phone, only with compatible Avinox-powered e-bikes.">
+<link rel="canonical" href="https://wingshift.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WingShift">
+<meta property="og:title" content="WingShift | Change the region on Avinox-powered e-bikes">
+<meta property="og:description" content="Change your bike’s region over Bluetooth and see each region’s assist limit. WingShift works offline on your phone, only with compatible Avinox-powered e-bikes.">
+<meta property="og:url" content="https://wingshift.app/">
+<meta property="og:image" content="https://wingshift.app/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The words Ride without borders beside WingShift on an iPhone, connected to a bike that reports New Zealand (NZ) with a standard regional limit of 45 km/h">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://wingshift.app/#website",
+   "url": "https://wingshift.app/",
+   "name": "WingShift",
+   "alternateName": "WingShift Offline",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://wingshift.app/#app",
+   "name": "WingShift Offline",
+   "alternateName": "WingShift",
+   "url": "https://wingshift.app/",
+   "description": "Change your bike’s region over Bluetooth and see each region’s assist limit. WingShift works offline on your phone, only with compatible Avinox-powered e-bikes.",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "iOS 17 or later",
+   "softwareRequirements": "A compatible Avinox drive system, display and firmware",
+   "image": "https://wingshift.app/share.jpg"
+  }
+ ]
+}
+</script>
 <meta name="theme-color" content="#08241f">
 <link rel="icon" href="./icon.png">
 <link rel="preload" href="./fonts/BarlowCondensed-Bold.woff2" as="font" type="font/woff2" crossorigin>
@@ -17,9 +55,9 @@
 
 <main>
 <section class="hero"><div class="wrap">
-  <h1>Change the region.<br>Ride without borders.</h1>
+  <h1>Ride without borders.</h1>
   <div class="copy">
-    <p class="lead">WingShift sets the region on your Avinox-powered e-bike from your phone, over Bluetooth. Each region has its own assist limit: 25 km/h in Europe, 32 in the United States, 45 in New Zealand.</p>
+    <p class="lead">WingShift sets the region and its assist limit on your Avinox-powered e-bike from your phone, over Bluetooth.</p>
     <p class="without">No VPN. No SpeedBox. No speed sensor hack.</p>
     <div class="stores" role="group" aria-label="Where to get WingShift">
       <div class="store"><b>iPhone</b> <span>Coming soon</span></div>
@@ -33,7 +71,7 @@
 <section class="story" id="how">
   <svg class="route" aria-hidden="true"><path class="ghost"/><path class="live"/><circle class="head" r="9"/></svg>
   <div class="wrap">
-    <h2>How a change goes</h2>
+    <h2>How it works</h2>
     <p class="intro">Pair your bike once in Avinox Ride. After that WingShift needs no internet, no account and nothing fitted to the bike.</p>
 
     <article class="step">
@@ -49,7 +87,7 @@
       <div class="rail"><span class="stop" data-stop>2</span></div>
       <div class="text">
         <h3>Review it, then apply</h3>
-        <p>You see the current region and limit beside the new ones before anything is sent. Nothing changes on the bike until you tap Apply settings.</p>
+        <p>You see the current region and limit beside the new ones. Nothing changes on the bike until you tap Apply settings.</p>
       </div>
       <figure class="phone"><img src="shots/en-store-4.webp" width="660" height="1435" loading="lazy" alt="The review screen, showing the current and the new region and standard regional limit above the Apply settings button"></figure>
     </article>
@@ -59,8 +97,7 @@
       <div class="text">
         <h3>See it verified</h3>
         <p>WingShift reads the bike again and shows Settings verified once the bike reports the new values.</p>
-        <p>Going back works the same way: pick your original region and apply it.</p>
-        <p class="aside">The screens here show a change from New Zealand back to Europe.</p>
+        <p>To go back, pick your original region and apply it.</p>
       </div>
       <figure class="phone"><img src="shots/en-store-5.webp" width="660" height="1435" loading="lazy" alt="The main screen after a change, with the notice Settings verified and the bike reporting Europe (EU), 25 km/h"></figure>
     </article>
@@ -68,8 +105,7 @@
 </section>
 
 <section class="limits"><div class="wrap">
-  <h2>Every region has its limit</h2>
-  <p class="intro">This is the speed WingShift’s table of region presets holds for each region. Some of the presets:</p>
+  <h2>Assist limits by region</h2>
   <div class="cols">
     <div><p class="num">25 <small>km/h</small></p><div class="bar" aria-hidden="true"><i style="width:55.6%"></i></div>
       <ul><li><b>Europe</b> (EU)</li><li><b>United Kingdom</b> (GB)</li><li><b>Switzerland</b> (CH)</li><li><b>Australia</b> (AU)</li></ul></div>
@@ -84,7 +120,7 @@
 <section class="rules"><div class="wrap">
   <h2>Check the rules where you ride</h2>
   <div>
-    <p>A region preset alone doesn’t guarantee your bike is legal to ride. A higher limit can make it illegal where that speed isn’t allowed, so only apply settings that are permitted where you ride.</p>
+    <p>A region preset alone doesn’t guarantee your bike is legal to ride. A higher limit can make it illegal in some places. Only apply settings that are permitted where you ride.</p>
     <p>Verification means the bike reported the expected values. It can’t confirm motor behavior, mechanical safety, manufacturer approval or legal compliance.</p>
   </div>
 </div></section>
@@ -102,7 +138,7 @@
     <p>A compatible Avinox drive system, display and firmware, and an iPhone with iOS 17 or later. Other motor systems aren’t supported. Pair your bike in Avinox Ride first.</p>
     <p class="more"><a href="support/#setup">Pair your bike and get set up</a> <a href="support/#compatibility">Check compatibility</a></p>
     <h3>Also in the app</h3>
-    <p>There’s an advanced diagnostic report if you want to look at more of what your bike reports. Your bike details and diagnostic logs stay on your phone unless you share a report.</p>
+    <p>The advanced diagnostic report shows you more information from your bike. Your bike details and diagnostic logs stay on your phone unless you share a report.</p>
   </div>
 </div></section>
 </main>
